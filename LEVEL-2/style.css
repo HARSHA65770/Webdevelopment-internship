@@ -1,0 +1,484 @@
+/* CSS Variables & Custom Responsive Design for Level 2 Tasks */
+
+:root {
+    --primary: #6366f1;
+    --primary-hover: #4f46e5;
+    --primary-light: #e0e7ff;
+    --success: #10b981;
+    --bg-main: #f8fafc;
+    --bg-card: #ffffff;
+    --text-main: #0f172a;
+    --text-muted: #64748b;
+    --border-color: #cbd5e1;
+    --radius-sm: 8px;
+    --radius-md: 12px;
+    --radius-lg: 20px;
+    --shadow-sm: 0 1px 3px rgba(0,0,0,0.05);
+    --shadow-md: 0 4px 6px -1px rgba(0,0,0,0.05), 0 2px 4px -2px rgba(0,0,0,0.05);
+    --shadow-lg: 0 20px 25px -5px rgba(0, 0, 0, 0.08), 0 8px 10px -6px rgba(0, 0, 0, 0.08);
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--bg-main);
+    color: var(--text-main);
+    line-height: 1.6;
+}
+
+/* Hub Banner Link */
+.hub-banner {
+    background: #0f172a;
+    color: #cbd5e1;
+    text-align: center;
+    padding: 8px 16px;
+    font-size: 14px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.hub-banner a {
+    color: #38bdf8;
+    text-decoration: none;
+    font-weight: 600;
+    transition: var(--transition-smooth);
+}
+
+.hub-banner a:hover {
+    color: #7dd3fc;
+    text-decoration: underline;
+}
+
+/* Navbar Navigation Menu (collapsing) */
+.navbar {
+    background-color: var(--bg-card);
+    border-bottom: 1px solid #e2e8f0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: var(--shadow-sm);
+}
+
+.nav-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 24px;
+    position: relative;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--text-main);
+    text-decoration: none;
+    letter-spacing: -0.5px;
+}
+
+.logo-accent {
+    color: var(--primary);
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 32px;
+    align-items: center;
+    transition: var(--transition-smooth);
+}
+
+.nav-link {
+    color: var(--text-muted);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 15px;
+    transition: var(--transition-smooth);
+    padding: 6px 0;
+    position: relative;
+}
+
+.nav-link::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background-color: var(--primary);
+    transition: var(--transition-smooth);
+}
+
+.nav-link:hover {
+    color: var(--primary);
+}
+
+.nav-link:hover::after,
+.nav-link.active::after {
+    width: 100%;
+}
+
+.nav-link.active {
+    color: var(--primary);
+}
+
+/* Hamburger Toggle Button (Hidden on Desktop) */
+.hamburger-toggle {
+    display: none;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 24px;
+    height: 18px;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+    z-index: 101;
+    outline: none;
+}
+
+.hamburger-bar {
+    width: 100%;
+    height: 2.5px;
+    background-color: var(--text-main);
+    border-radius: 4px;
+    transition: var(--transition-smooth);
+}
+
+/* Main Layout */
+.main-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 24px;
+}
+
+.page-header {
+    text-align: center;
+    max-width: 800px;
+    margin: 40px auto 60px auto;
+}
+
+.page-header h1 {
+    font-size: 42px;
+    font-weight: 800;
+    letter-spacing: -1px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.page-header p {
+    font-size: 18px;
+    color: var(--text-muted);
+}
+
+/* Badge Styling */
+.badge {
+    background-color: var(--primary-light);
+    color: var(--primary);
+    padding: 6px 12px;
+    border-radius: 50px;
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    display: inline-block;
+    margin-bottom: 16px;
+}
+
+/* Section Title */
+.section-title {
+    text-align: center;
+    max-width: 600px;
+    margin: 0 auto 40px auto;
+}
+
+.section-title h2 {
+    font-size: 28px;
+    font-weight: 800;
+    margin-bottom: 12px;
+}
+
+.section-title p {
+    color: var(--text-muted);
+}
+
+.section-divider {
+    border: 0;
+    height: 1px;
+    background-color: #cbd5e1;
+    margin: 60px 0;
+    opacity: 0.5;
+}
+
+/* Custom Responsive Grid (Task 2.1) */
+.custom-grid {
+    display: grid;
+    /* Desktop Default: 4 Columns */
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+}
+
+.grid-card {
+    background-color: var(--bg-card);
+    border: 1px solid #e2e8f0;
+    border-radius: var(--radius-lg);
+    padding: 28px;
+    box-shadow: var(--shadow-sm);
+    display: flex;
+    flex-direction: column;
+    transition: var(--transition-smooth);
+    position: relative;
+}
+
+.grid-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-lg);
+    border-color: var(--primary-light);
+}
+
+.card-num {
+    font-size: 36px;
+    font-weight: 800;
+    color: #e2e8f0;
+    line-height: 1;
+    margin-bottom: 16px;
+}
+
+.grid-card h3 {
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.grid-card p {
+    font-size: 14px;
+    color: var(--text-muted);
+    margin-bottom: 20px;
+    flex-grow: 1;
+}
+
+.card-status {
+    align-self: flex-start;
+    font-size: 11px;
+    font-weight: 700;
+    padding: 4px 10px;
+    border-radius: 4px;
+    background-color: var(--bg-main);
+    color: var(--text-muted);
+    text-transform: uppercase;
+}
+
+.card-status.active {
+    background-color: #ecfdf5;
+    color: var(--success);
+}
+
+/* Framework Preview Cards (Task 1) */
+.framework-links-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 32px;
+}
+
+.framework-card {
+    background-color: var(--bg-card);
+    border: 1px solid #e2e8f0;
+    border-radius: var(--radius-lg);
+    padding: 40px;
+    box-shadow: var(--shadow-md);
+    transition: var(--transition-smooth);
+}
+
+.framework-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-lg);
+}
+
+.bulma-preview:hover {
+    border-color: #d8b4fe;
+}
+
+.bootstrap-preview:hover {
+    border-color: #93c5fd;
+}
+
+.card-icon {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.framework-card h3 {
+    font-size: 22px;
+    font-weight: 800;
+    margin-bottom: 12px;
+}
+
+.framework-card p {
+    font-size: 15px;
+    color: var(--text-muted);
+    margin-bottom: 28px;
+}
+
+.framework-btn {
+    display: inline-block;
+    padding: 12px 24px;
+    border-radius: var(--radius-md);
+    font-weight: 700;
+    font-size: 15px;
+    text-decoration: none;
+    transition: var(--transition-smooth);
+}
+
+.btn-bulma {
+    background-color: #f3e8ff;
+    color: #a855f7;
+}
+
+.btn-bulma:hover {
+    background-color: #a855f7;
+    color: white;
+}
+
+.btn-bootstrap {
+    background-color: #dbeafe;
+    color: #2563eb;
+}
+
+.btn-bootstrap:hover {
+    background-color: #2563eb;
+    color: white;
+}
+
+/* Footer Section */
+.footer {
+    border-top: 1px solid #e2e8f0;
+    background-color: var(--bg-card);
+    padding: 40px 24px;
+    text-align: center;
+    margin-top: 80px;
+}
+
+.footer-content p {
+    color: var(--text-muted);
+    font-size: 15px;
+    font-weight: 500;
+}
+
+.footer-sub {
+    margin-top: 6px;
+    font-size: 13px !important;
+    opacity: 0.8;
+}
+
+/* ==========================================================================
+   CSS Media Queries (Level 2, Task 2.1)
+   ========================================================================== */
+
+/* Tablet Viewport Breakpoint: 1024px and down */
+@media (max-width: 1024px) {
+    .custom-grid {
+        /* Adapt custom grid to 2 Columns */
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Mobile Viewport Breakpoint: 768px and down */
+@media (max-width: 768px) {
+    /* Collapse & Transform Header Titles */
+    .page-header h1 {
+        font-size: 32px;
+        letter-spacing: -0.5px;
+    }
+    
+    .page-header p {
+        font-size: 16px;
+    }
+
+    /* Convert visual grid layout to 1 Column Stack */
+    .custom-grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* Convert Framework link grids to stack */
+    .framework-links-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .framework-card {
+        padding: 30px;
+    }
+
+    /* ----------------------------------------------------------------------
+       Mobile Navigation Menu collapsing into Hamburger Menu (Level 2, Task 2.2)
+       ---------------------------------------------------------------------- */
+    
+    /* Display the toggle button */
+    .hamburger-toggle {
+        display: flex;
+    }
+
+    /* Navbar links panel initial drawer state (collapsed) */
+    .nav-links {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background-color: var(--bg-card);
+        border-bottom: 1px solid #e2e8f0;
+        flex-direction: column;
+        gap: 0;
+        padding: 0;
+        width: 100%;
+        max-height: 0;
+        overflow: hidden;
+        box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.05);
+    }
+
+    .nav-links li {
+        width: 100%;
+        text-align: center;
+        border-top: 1px solid #f1f5f9;
+    }
+
+    .nav-links li a {
+        display: block;
+        padding: 16px;
+        width: 100%;
+    }
+
+    .nav-link::after {
+        display: none; /* Hide under-line decoration on mobile */
+    }
+
+    /* Expanded Navbar link panel state (Active/Expanded) */
+    .nav-links.active {
+        max-height: 250px; /* Expands to show options */
+    }
+
+    /* Hamburger Menu Animate into "X" when active */
+    .hamburger-toggle.active .hamburger-bar:nth-child(1) {
+        transform: translateY(7.5px) rotate(45deg);
+    }
+
+    .hamburger-toggle.active .hamburger-bar:nth-child(2) {
+        opacity: 0;
+    }
+
+    .hamburger-toggle.active .hamburger-bar:nth-child(3) {
+        transform: translateY(-8px) rotate(-45deg);
+    }
+}

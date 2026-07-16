@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Design & Frameworks - Level 2 Tasks</title>
+    
+    <!-- Google Font for Modern Typography -->
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Link to Local Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Back to Hub Navigation Banner -->
+    <div class="hub-banner">
+        <span>👉 Working on Level 2 Tasks</span>
+        <a href="../index.html">Back to Master Hub</a>
+    </div>
+
+    <!-- Collapsible Navigation Navbar (Level 2, Task 2.2) -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <span class="logo-accent">Cognifyz</span> Level 2
+            </a>
+            
+            <!-- Hamburger Menu Icon (visible only on mobile) -->
+            <button class="hamburger-toggle" id="hamburgerToggle" aria-label="Toggle Navigation menu">
+                <span class="hamburger-bar"></span>
+                <span class="hamburger-bar"></span>
+                <span class="hamburger-bar"></span>
+            </button>
+            
+            <!-- Navbar Links (collapses on mobile) -->
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#responsive-demo" class="nav-link active">Custom Grid</a></li>
+                <li><a href="bulma-card.html" class="nav-link">Bulma Card Component</a></li>
+                <li><a href="bootstrap-grid.html" class="nav-link">Bootstrap Grid</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Main Container -->
+    <main class="main-container">
+
+        <!-- SECTION: Media Queries Explanation -->
+        <header class="page-header">
+            <span class="badge">Level 2 - Task 2</span>
+            <h1>Custom CSS Media Queries & Responsive Menus</h1>
+            <p>Resize your browser window or toggle mobile simulation in DevTools to see the hamburger menu collapse and the responsive grid reflow in real-time.</p>
+        </header>
+
+        <!-- Responsive Visual Demo Grid (Level 2, Task 2.1) -->
+        <section id="responsive-demo" class="demo-section">
+            <div class="section-title">
+                <h2>Custom Responsive Grid Showcase</h2>
+                <p>Designed using raw CSS Flexbox, Grid, and Media Queries (zero external frameworks).</p>
+            </div>
+
+            <!-- Visual Grid: 4 columns on desktop, 2 on tablet, 1 on mobile -->
+            <div class="custom-grid">
+                
+                <!-- Card 1 -->
+                <div class="grid-card">
+                    <div class="card-num">01</div>
+                    <h3>Desktop View</h3>
+                    <p>On screens wider than 1024px, this grid lays out in <strong>four columns</strong>, occupying the full horizontal grid line with comfortable margins.</p>
+                    <span class="card-status active">4 Columns</span>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="grid-card">
+                    <div class="card-num">02</div>
+                    <h3>Tablet View</h3>
+                    <p>On screens between 768px and 1024px, the media queries trigger a wrap, adapting the grid to a balanced <strong>two-column layout</strong>.</p>
+                    <span class="card-status active">2 Columns</span>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="grid-card">
+                    <div class="card-num">03</div>
+                    <h3>Mobile Stack</h3>
+                    <p>On viewports narrower than 768px, columns stack vertically into a <strong>single column</strong>. Fonts contract and spacing reduces for easy reading.</p>
+                    <span class="card-status active">1 Column</span>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="grid-card">
+                    <div class="card-num">04</div>
+                    <h3>Hamburger Menu</h3>
+                    <p>Under 768px, the navigation links retract into a vertical slider toggled by the hamburger button, saving vital screen real-estate.</p>
+                    <span class="card-status active">Toggled Menu</span>
+                </div>
+
+            </div>
+        </section>
+
+        <hr class="section-divider">
+
+        <!-- SECTION: CSS Framework Previews (Level 2, Task 1) -->
+        <section class="frameworks-section">
+            <div class="section-title">
+                <span class="badge">Level 2 - Task 1</span>
+                <h2>Front-End CSS Framework Demos</h2>
+                <p>Click below to open the dedicated pages demonstrating pre-packaged responsiveness using Bulma and Bootstrap.</p>
+            </div>
+
+            <div class="framework-links-grid">
+                
+                <!-- Bulma Preview Link -->
+                <div class="framework-card link-card bulma-preview">
+                    <div class="card-icon">🟣</div>
+                    <h3>Bulma Card</h3>
+                    <p>See a responsive article card styled entirely with Bulma CSS, featuring rounded shapes and typography scaling.</p>
+                    <a href="bulma-card.html" class="framework-btn btn-bulma">Open Bulma Demo &rarr;</a>
+                </div>
+
+                <!-- Bootstrap Preview Link -->
+                <div class="framework-card link-card bootstrap-preview">
+                    <div class="card-icon">🔵</div>
+                    <h3>Bootstrap Grid</h3>
+                    <p>Examine a Bootstrap 5 grid layout illustrating automatic column distribution across breakpoints.</p>
+                    <a href="bootstrap-grid.html" class="framework-btn btn-bootstrap">Open Bootstrap Demo &rarr;</a>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2026 Cognifyz Technologies. All rights reserved.</p>
+            <p class="footer-sub">Designed for Web Developer Internship Program.</p>
+        </div>
+    </footer>
+
+    <!-- Link to Javascript Logic -->
+    <script src="script.js"></script>
+</body>
+</html>

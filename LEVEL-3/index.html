@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Manipulation - Level 3 Tasks</title>
+    
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Link to Local Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Back to Hub Navigation Banner -->
+    <div class="hub-banner">
+        <span>👉 Working on Level 3 Tasks</span>
+        <a href="../index.html">Back to Master Hub</a>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <span class="logo-accent">Cognifyz</span> Level 3
+            </a>
+            
+            <ul class="nav-links">
+                <li><a href="#gallery" class="nav-link active">Gallery</a></li>
+                <li><a href="#slideshow" class="nav-link">Slideshow</a></li>
+                <li><a href="landing.html" class="nav-link highlight">Internship Landing Page</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Main Container -->
+    <main class="main-container">
+
+        <!-- Header -->
+        <header class="page-header">
+            <span class="badge">Level 3 - Task 1</span>
+            <h1>Image Manipulation & Gallery Workflows</h1>
+            <p>Explore image transformation systems using CSS and Javascript. View interactive thumbnails that enlarge into a Lightbox modal and automatic slideshow panels.</p>
+        </header>
+
+        <!-- SECTION 1: Image Gallery (Level 3, Task 1.1) -->
+        <section id="gallery" class="section gallery-section">
+            <div class="section-title">
+                <h2>Interactive Lightbox Gallery</h2>
+                <p>Hover over the thumbnails to see smooth CSS zoom effects. Click any thumbnail to expand the image in an overlay lightbox modal.</p>
+            </div>
+
+            <!-- Thumbnail Grid -->
+            <div class="gallery-grid">
+                
+                <div class="gallery-item" data-full="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=1200&q=80" data-caption="Advanced Scripting & Core Development Environment">
+                    <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=500&q=80" alt="Code lines on screen" class="gallery-thumb">
+                    <div class="thumb-overlay">
+                        <span class="zoom-icon">🔍</span>
+                        <p class="thumb-title">Software Development</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-full="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1200&q=80" data-caption="Responsive Design Testing & Workspace Layouts">
+                    <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=500&q=80" alt="Laptop & cup" class="gallery-thumb">
+                    <div class="thumb-overlay">
+                        <span class="zoom-icon">🔍</span>
+                        <p class="thumb-title">Frontend Engineering</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-full="https://images.unsplash.com/photo-1504639725590-34d0984388bd?auto=format&fit=crop&w=1200&q=80" data-caption="Data Analytics & Server Configuration Hubs">
+                    <img src="https://images.unsplash.com/photo-1504639725590-34d0984388bd?auto=format&fit=crop&w=500&q=80" alt="Server workspace" class="gallery-thumb">
+                    <div class="thumb-overlay">
+                        <span class="zoom-icon">🔍</span>
+                        <p class="thumb-title">Systems & Servers</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-full="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1200&q=80" data-caption="Collaborative Team Briefings & Wireframe Design">
+                    <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=500&q=80" alt="Team brainstorming" class="gallery-thumb">
+                    <div class="thumb-overlay">
+                        <span class="zoom-icon">🔍</span>
+                        <p class="thumb-title">Team Collaboration</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Custom JS Lightbox Modal Overlay (Level 3, Task 1.1) -->
+        <div id="lightboxModal" class="lightbox-overlay">
+            <button class="lightbox-close" id="lightboxClose" aria-label="Close Lightbox">&times;</button>
+            <button class="lightbox-prev" id="lightboxPrev" aria-label="Previous Image">&#10094;</button>
+            <button class="lightbox-next" id="lightboxNext" aria-label="Next Image">&#10095;</button>
+            
+            <div class="lightbox-content">
+                <img id="lightboxImg" src="" alt="Enlarged view">
+                <div id="lightboxCaption" class="lightbox-caption">Image caption text</div>
+            </div>
+        </div>
+
+        <hr class="section-divider">
+
+        <!-- SECTION 2: Auto Slideshow (Level 3, Task 1.2) -->
+        <section id="slideshow" class="section slideshow-section">
+            <div class="section-title">
+                <h2>Automatic Image Slideshow</h2>
+                <p>This carousel loops infinitely and transitions slides automatically every 4 seconds. Supports next/prev arrow hotkeys and play/pause controls.</p>
+            </div>
+
+            <!-- Slideshow Container -->
+            <div class="slideshow-wrapper">
+                
+                <!-- Slide List -->
+                <div class="slides-container">
+                    
+                    <!-- Slide 1 -->
+                    <div class="slide active">
+                        <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1200&h=500&q=80" alt="Tech background 1">
+                        <div class="slide-caption">
+                            <h3>Cloud Network Architectures</h3>
+                            <p>Delivering high availability infrastructure globally.</p>
+                        </div>
+                    </div>
+
+                    <!-- Slide 2 -->
+                    <div class="slide">
+                        <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=1200&h=500&q=80" alt="Tech background 2">
+                        <div class="slide-caption">
+                            <h3>Modern Application Engineering</h3>
+                            <p>Building semantic and performant front-end code bases.</p>
+                        </div>
+                    </div>
+
+                    <!-- Slide 3 -->
+                    <div class="slide">
+                        <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1200&h=500&q=80" alt="Tech background 3">
+                        <div class="slide-caption">
+                            <h3>Interactive Interface Design</h3>
+                            <p>Structuring interfaces that engage and captivate modern users.</p>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Navigation Arrows -->
+                <button class="slide-arrow prev-arrow" id="slidePrev">&#10094;</button>
+                <button class="slide-arrow next-arrow" id="slideNext">&#10095;</button>
+
+                <!-- Slides Control (Play / Pause) -->
+                <button class="slide-control" id="slidePlayPause" aria-label="Pause slideshow">⏸</button>
+
+                <!-- Indicator Dots -->
+                <div class="slides-dots" id="slidesDots">
+                    <span class="dot active" data-index="0"></span>
+                    <span class="dot" data-index="1"></span>
+                    <span class="dot" data-index="2"></span>
+                </div>
+
+            </div>
+        </section>
+
+        <hr class="section-divider">
+
+        <!-- LANDING PAGE ROUTE CARDS (Level 3, Task 2 entry) -->
+        <section class="landing-portal">
+            <div class="portal-card">
+                <span class="portal-badge">Level 3 - Task 2</span>
+                <h2>Web Developer Internship Landing Page</h2>
+                <p>We built a professional, conversion-focused landing page for the Cognifyz Technologies Web Developer Internship containing overview details, qualifications, mentoring highlights, contact channels, and a working application submission modal.</p>
+                <a href="landing.html" class="portal-btn">View Standalone Landing Page &rarr;</a>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2026 Cognifyz Technologies. All rights reserved.</p>
+            <p class="footer-sub">Designed for Web Developer Internship Program.</p>
+        </div>
+    </footer>
+
+    <!-- Link to Javascript Logic -->
+    <script src="script.js"></script>
+</body>
+</html>

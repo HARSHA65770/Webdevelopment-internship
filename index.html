@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cognifyz Web Development Internship - Portfolio Hub</title>
+    
+    <!-- Google Font for Modern Typography -->
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Link to Master Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header Navigation -->
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <span class="logo-accent">Cognifyz</span> Internship Hub
+            </a>
+            <div class="nav-status">
+                <span class="status-indicator"></span> Active Cohort
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Container -->
+    <main class="main-container">
+
+        <!-- Hero Section -->
+        <section class="hero-section">
+            <div class="hero-content">
+                <span class="badge">Master Portfolio Hub</span>
+                <h1>Cognifyz Technologies Web Developer Internship</h1>
+                <p>Welcome to the central hub demonstrating the completed tasks for the web developer internship program. This project showcases structured layouts, client-side interactions, CSS frameworks, responsive media queries, and high-converting landing pages.</p>
+            </div>
+
+            <!-- Interactive Progress Widget -->
+            <div class="progress-widget">
+                <div class="progress-circle-box">
+                    <!-- SVG Circular Progress Bar -->
+                    <svg class="progress-ring" width="120" height="120">
+                        <circle class="progress-ring-bg" stroke="#1e293b" stroke-width="8" fill="transparent" r="50" cx="60" cy="60"/>
+                        <circle class="progress-ring-bar" stroke="url(#gradient)" stroke-width="8" fill="transparent" r="50" cx="60" cy="60"/>
+                        <!-- Define Gradient for Circle Stroke -->
+                        <defs>
+                            <linearGradient id="gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" stop-color="#6366f1" />
+                                <stop offset="100%" stop-color="#d946ef" />
+                            </linearGradient>
+                        </defs>
+                    </svg>
+                    <div class="progress-percentage">100%</div>
+                </div>
+                <div class="progress-info">
+                    <h3>Overall Tasks</h3>
+                    <p>6/6 Tasks Completed</p>
+                    <span class="status-tag">Completed</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Levels Grid -->
+        <section class="levels-section">
+            <div class="section-title">
+                <h2>Explore Completed Internship Levels</h2>
+                <p>Select a level card below to view the interactive widgets, layouts, and standalone pages implemented for each task.</p>
+            </div>
+
+            <div class="levels-grid">
+                
+                <!-- Level 1 Card -->
+                <div class="level-card">
+                    <div class="level-header">
+                        <span class="level-tag l1">Level 1</span>
+                        <span class="task-count">2 Tasks</span>
+                    </div>
+                    <h3>Basics & JS Interactions</h3>
+                    <p>Fundamental training on semantic HTML structuring, modern CSS styling patterns, form submissions, and basic JavaScript client-side operations.</p>
+                    
+                    <ul class="task-list">
+                        <li><strong>HTML/CSS Page:</strong> Hero layout with custom input elements, menus, and inline styling.</li>
+                        <li><strong>DOM Interactivity:</strong> Color-cycling background previews, time greetings, and mathematical calculators.</li>
+                    </ul>
+
+                    <div class="level-footer">
+                        <div class="tech-tags">
+                            <span>HTML5</span>
+                            <span>CSS3</span>
+                            <span>JavaScript</span>
+                        </div>
+                        <a href="LEVEL-1/index.html" class="level-btn">Explore Level 1 &rarr;</a>
+                    </div>
+                </div>
+
+                <!-- Level 2 Card -->
+                <div class="level-card">
+                    <div class="level-header">
+                        <span class="level-tag l2">Level 2</span>
+                        <span class="task-count">2 Tasks</span>
+                    </div>
+                    <h3>Frameworks & Responsiveness</h3>
+                    <p>Leveraging external frontend frameworks for responsive design alongside custom media queries and mobile layout mechanics.</p>
+                    
+                    <ul class="task-list">
+                        <li><strong>CSS Frameworks:</strong> Card construction using Bulma and fluid grid arrays using Bootstrap 5.</li>
+                        <li><strong>Responsive Adaptation:</strong> Media queries scaling viewports, and mobile hamburger navigation drawers.</li>
+                    </ul>
+
+                    <div class="level-footer">
+                        <div class="tech-tags">
+                            <span>Bootstrap</span>
+                            <span>Bulma</span>
+                            <span>Media Queries</span>
+                        </div>
+                        <a href="LEVEL-2/index.html" class="level-btn">Explore Level 2 &rarr;</a>
+                    </div>
+                </div>
+
+                <!-- Level 3 Card -->
+                <div class="level-card">
+                    <div class="level-header">
+                        <span class="level-tag l3">Level 3</span>
+                        <span class="task-count">2 Tasks</span>
+                    </div>
+                    <h3>Image Manipulation & Landing</h3>
+                    <p>Constructing interactive visual galleries, slide carousels, and high-converting internship portals with custom application modals.</p>
+                    
+                    <ul class="task-list">
+                        <li><strong>Image Gallery:</strong> Magnifying click transitions, lightbox modals, and fading slideshows.</li>
+                        <li><strong>Internship Landing Page:</strong> Rich summaries, qualification tables, maps, CTA forms, and footers.</li>
+                    </ul>
+
+                    <div class="level-footer">
+                        <div class="tech-tags">
+                            <span>Slideshow</span>
+                            <span>Lightbox</span>
+                            <span>Landing Page</span>
+                        </div>
+                        <a href="LEVEL-3/index.html" class="level-btn">Explore Level 3 &rarr;</a>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2026 Cognifyz Technologies. All rights reserved.</p>
+            <p class="footer-sub">Internship task dashboard created with HTML5, CSS3, and Vanilla JavaScript.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
